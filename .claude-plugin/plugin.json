@@ -1,0 +1,8 @@
+{
+  "name": "council-of-minds",
+  "version": "1.0.0",
+  "description": "A decision council for Claude: 21 lenses from history and business books, in seven clusters, question your plan, then report where they agree, where they clash and one next move.",
+  "author": { "name": "Saif Shah" },
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}

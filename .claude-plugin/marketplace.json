@@ -1,0 +1,12 @@
+{
+  "name": "council-of-minds",
+  "description": "Council of Minds: a decision council skill for Claude Code.",
+  "owner": { "name": "Saif Shah" },
+  "plugins": [
+    {
+      "name": "council-of-minds",
+      "source": "./",
+      "description": "A decision council for Claude: 21 lenses from history and business books, in seven clusters, question your plan, then report where they agree, where they clash and one next move."
+    }
+  ]
+}
